@@ -1,0 +1,20 @@
+/* Content styles for Web Scraper Pro */
+
+/* Scanning animation line */
+@keyframes __wsp_scan {
+  0% { top: 0%; }
+  100% { top: 100%; }
+}
+
+.__wsp_scanning::before {
+  content: '';
+  position: fixed;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, #6366f1, transparent);
+  box-shadow: 0 0 15px 3px rgba(99, 102, 241, 0.6);
+  z-index: 2147483647;
+  animation: __wsp_scan 1.5s linear infinite;
+  pointer-events: none;
+}
