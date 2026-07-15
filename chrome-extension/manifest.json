@@ -2,6 +2,8 @@
   "manifest_version": 3,
   "name": "Web Scraper Pro - كاشط الويب الاحترافي",
   "version": "1.6.0",
+  "author": "Ahmed Almaghz",
+  "homepage_url": "https://github.com/AhmedAlmaghz/web-scraping-pro",
   "description": "تحويل صفحات الويب إلى Markdown أو PDF مع لقطة شاشة كاملة للصفحة.",
   "icons": {
     "16": "icons/icon16.png",

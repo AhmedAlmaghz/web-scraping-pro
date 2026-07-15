@@ -1,7 +1,7 @@
 {
   "name": "web-scraper-pro",
   "private": true,
-  "version": "0.1.5",
+  "version": "1.6.0",
   "author": "Ahmed Almaghz",
   "description": "Web Scraper Pro - كاشط الويب الاحترافي",
   "type": "module",
