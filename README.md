@@ -195,7 +195,7 @@ Web Scraper Pro هو إضافة متصفح Chrome التي تسهل عليك:
 
 | النافذة المنبثقة | أدوات التحديد | لقطة شاشة كاملة |
 |-------------------|---------------|-----------------|
-| ![Popup](screenshots/popup.png) | ![Picker](screenshots/picker.png) | ![Screenshot](screenshots/screenshot.png) |
+| ![Popup](WebScrapingPro.png) | ![Picker](screenshots/picker.png) | ![Screenshot](WebScrapingPro.png) |
 
 </details>
 
@@ -229,4 +229,3 @@ Web Scraper Pro هو إضافة متصفح Chrome التي تسهل عليك:
 ---
 
 > **ملاحظة**: هذه الإضافة مخصصة للاستخدام الشخصي والتعليمي. يرجى احترام شروط الاستخدام وقوانين حقوق الملكية للمواقع التي تُشتت منها.
-</tool_call>
