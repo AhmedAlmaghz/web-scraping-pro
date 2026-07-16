@@ -3,11 +3,18 @@
   "private": true,
   "version": "1.6.0",
   "author": "Ahmed Almaghz",
+  "homepage": "https://ahmedalmaghz.github.io/web-scraper-pro",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AhmedAlmaghz/web-scraper-pro"
+  },
   "description": "Web Scraper Pro - كاشط الويب الاحترافي",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist",
     "preview": "vite preview"
   },
   "dependencies": {
@@ -31,6 +38,7 @@
     "@types/react": "19.2.7",
     "@types/react-dom": "19.2.3",
     "@vitejs/plugin-react": "5.1.1",
+    "gh-pages": "^6.3.0",
     "tailwindcss": "4.1.17",
     "typescript": "5.9.3",
     "vite": "7.3.2",

@@ -6,7 +6,10 @@
 
 **أداة قوية لتحويل صفحات الويب إلى Markdown أو PDF مع لقطة شاشة كاملة للصفحة**
 
-![Web Scraper Pro Preview](chrome-extension/icons/icon128.png)
+
+
+<!-- ![Web Scraper Pro Preview](chrome-extension/icons/icon128.png)  -->
+![Web Scraper Pro Preview](WebScrapingPro.png)
 
 ---
 
